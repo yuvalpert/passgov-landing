@@ -105,6 +105,15 @@
   .example-item .ex-icon svg{width:32px;height:32px}
   .example-item h4{font-size:1.1rem;font-weight:600;margin-bottom:12px;color:var(--gold-light)}
   .example-item p{font-size:.95rem;color:rgba(255,255,255,.8);line-height:1.5}
+  .ai-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin:8px 0 36px}
+  .ai-step{border:1px solid rgba(227,197,102,.35);border-radius:14px;padding:20px;background:rgba(255,255,255,.03)}
+  .ai-step b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--gold);color:var(--navy-950);font-weight:800;margin-bottom:10px}
+  .ai-step h4{color:var(--gold-light);font-size:1.05rem;margin-bottom:6px}
+  .ai-step p{color:#B9C6D6;font-size:.95rem}
+  .ai-cta{text-align:center}
+  .ai-cta .btn-primary{display:inline-block}
+  .ai-cta p{margin-top:14px;color:#B9C6D6;font-size:.95rem}
+  .ai-cta p a{color:var(--gold-light)}
   .examples-cta{text-align:center;margin-top:40px;font-size:.95rem;color:rgba(255,255,255,.9)}
   .examples-cta strong{color:var(--gold-light);font-weight:600}
   footer{background:var(--navy-950);color:#8FA1B6;padding:34px 0;font-size:.88rem;border-top:1px solid rgba(201,162,39,.2)}
@@ -150,7 +159,7 @@
       </svg>
       <span class="brand-txt" dir="ltr"><strong>PASSGOV</strong><small dir="rtl">יובל אלפרט · מומחה תמיכות ממשלתיות בשילוב AI</small></span>
     </a>
-    <a class="cta" href="#form">לבדיקת דוח</a>
+    <a class="cta" href="#ai">שדרוג AI לעמותה</a>
   </div>
 </header>
 
@@ -167,7 +176,7 @@
       <p class="proof">ב-<b data-s="first_pct">46%</b> מהעמותות שבדקו, הבדיקה הראשונה מצאה ליקוי שדרש תיקון לפני ההגשה.</p>
       <div class="hero-actions">
         <a class="btn-primary" href="#form">בדקו דוח עכשיו</a>
-        <a class="btn-ghost" href="#how">איך זה עובד ←</a>
+        <a class="btn-ghost" href="#ai">שדרוג AI לעמותה ←</a>
       </div>
       <div class="trust">
         <div>
@@ -223,6 +232,77 @@
     </div>
   </div>
 </section>
+
+  <section class="examples" id="ai">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker" style="color:var(--gold-light)">שדרוג AI לעמותה</div>
+        <h2>מה שבניתי בעמותה שלי, אני בונה גם אצלכם</h2>
+        <p>הבודק התחיל מבעיה אמיתית בגרעין חברתי יפו. אחריו באו עוד מערכות שחוסכות לנו שעות בכל שבוע. אלה כבר עובדות אצלנו:</p>
+      </div>
+      <div class="examples-grid">
+        <div class="example-item">
+          <div class="ex-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#E3C566" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 11l3 3L22 4"></path>
+              <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+            </svg>
+          </div>
+          <h4>הכנה לביקורת עומק</h4>
+          <p>איסוף החומרים, איתור הפערים וסידור התיק מראש — במקום לרוץ אחרי מסמכים כשהמבקר כבר בדלת.</p>
+        </div>
+        <div class="example-item">
+          <div class="ex-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#E3C566" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </div>
+          <h4>מיילים שמדברים עם המערכות</h4>
+          <p>מסמך שנכנס במייל מגיע למקום הנכון, והבקשות החוזרות של רואה החשבון והרשויות מקבלות מענה בלי לחפש כל פעם מחדש.</p>
+        </div>
+        <div class="example-item">
+          <div class="ex-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#E3C566" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+            </svg>
+          </div>
+          <h4>שלוש שנים של מסמכי עמותה מסודרות</h4>
+          <p>אישורים, חוזים, פרוטוקולים וחשבוניות — נגישים בחיפוש אחד בדרייב.</p>
+        </div>
+        <div class="example-item">
+          <div class="ex-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#E3C566" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+          </div>
+          <h4>וואטסאפ שלא נעלם</h4>
+          <p>מה שסוכם בהתכתבות נשמר וניתן לאחזור, במקום להיעלם בין הקבוצות.</p>
+        </div>
+        <div class="example-item">
+          <div class="ex-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#E3C566" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+          </div>
+          <h4>בודק משכורות לפני כל הרצה</h4>
+          <p>רגע אחרי שהרצתי אותו הוא הקפיץ שבעה עובדים שצריכים רענון — הודעות תנאי שכר שלא עודכנו ומסמכים שחסרו בתיק. מעכשיו כל הוצאת משכורת עוברת דרכו קודם.</p>
+        </div>
+      </div>
+      <div class="ai-steps">
+        <div class="ai-step"><b>1</b><h4>שיחת היכרות</h4><p>20 דקות. מבינים איפה הולך אצלכם הזמן: דוחות, מסמכים, מיילים, שכר, תמיכות.</p></div>
+        <div class="ai-step"><b>2</b><h4>הצעה כתובה</h4><p>מה כדאי לבנות קודם, כמה זמן זה ייקח ובכמה.</p></div>
+        <div class="ai-step"><b>3</b><h4>בנייה והטמעה</h4><p>המערכת עובדת אצלכם, והצוות יודע להשתמש בה.</p></div>
+      </div>
+      <div class="ai-cta">
+        <a class="btn-primary" href="https://wa.me/972528119291?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%99%D7%95%D7%91%D7%9C%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%A9%D7%93%D7%A8%D7%95%D7%92%20AI%20%D7%9C%D7%A2%D7%9E%D7%95%D7%AA%D7%94%20%D7%A9%D7%9C%D7%A0%D7%95" target="_blank" rel="noopener">לשיחת היכרות על שדרוג AI</a>
+        <p>או בטלפון: <a href="tel:+972528119291" dir="ltr">052-8119291</a></p>
+      </div>
+    </div>
+  </section>
 
 <section id="how">
   <div class="container">
@@ -292,68 +372,6 @@
   </div>
 </section>
 
-  <section class="examples">
-    <div class="container">
-      <div class="sec-head">
-        <div class="kicker" style="color:var(--gold-light)">דוגמאות נוספות</div>
-        <h2>הבודק הוא דוגמה אחת. יש עוד.</h2>
-        <p>בניתי את הבודק כי הייתי צריך אותו בעמותה שלי. באותה דרך בניתי עוד כמה דברים — כולם התחילו מבעיה אמיתית ולא מרעיון:</p>
-      </div>
-      <div class="examples-grid">
-        <div class="example-item">
-          <div class="ex-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#E3C566" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M9 11l3 3L22 4"></path>
-              <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
-            </svg>
-          </div>
-          <h4>הכנה לביקורת עומק</h4>
-          <p>איסוף החומרים, איתור הפערים וסידור התיק מראש — במקום לרוץ אחרי מסמכים כשהמבקר כבר בדלת.</p>
-        </div>
-        <div class="example-item">
-          <div class="ex-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#E3C566" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-              <polyline points="22,6 12,13 2,6"></polyline>
-            </svg>
-          </div>
-          <h4>מיילים שמדברים עם המערכות</h4>
-          <p>מסמך שנכנס במייל מגיע למקום הנכון, והבקשות החוזרות של רואה החשבון והרשויות מקבלות מענה בלי לחפש כל פעם מחדש.</p>
-        </div>
-        <div class="example-item">
-          <div class="ex-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#E3C566" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
-            </svg>
-          </div>
-          <h4>שלוש שנים של מסמכי עמותה מסודרות</h4>
-          <p>אישורים, חוזים, פרוטוקולים וחשבוניות — נגישים בחיפוש אחד בדרייב.</p>
-        </div>
-        <div class="example-item">
-          <div class="ex-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#E3C566" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
-            </svg>
-          </div>
-          <h4>וואטסאפ שלא נעלם</h4>
-          <p>מה שסוכם בהתכתבות נשמר וניתן לאחזור, במקום להיעלם בין הקבוצות.</p>
-        </div>
-        <div class="example-item">
-          <div class="ex-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#E3C566" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-              <circle cx="9" cy="7" r="4"></circle>
-              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-            </svg>
-          </div>
-          <h4>בודק משכורות לפני כל הרצה</h4>
-          <p>רגע אחרי שהרצתי אותו הוא הקפיץ שבעה עובדים שצריכים רענון — הודעות תנאי שכר שלא עודכנו ומסמכים שחסרו בתיק. מעכשיו כל הוצאת משכורת עוברת דרכו קודם.</p>
-        </div>
-      </div>
-      <p class="examples-cta">אם משהו מזה מהדהד אצלכם — <a href="/contact/" style="color:inherit;text-decoration:none"><strong>דברו איתי</strong></a>.</p>
-    </div>
-  </section>
 
 <section class="form-sec" id="form">
   <div class="container">
